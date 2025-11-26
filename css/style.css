@@ -1,0 +1,60 @@
+/*estilos del login*/
+.login{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    margin: 0;
+}
+.formulario{
+    display: flex;
+    flex-direction: column;
+    width: 225px;
+    gap: 10px;
+    border: 2px solid #d4d4d4;
+    padding: 10px;
+}
+input[type="submit"].enviar{
+    width: 25%;
+    background-color: rgb(0, 255, 255);
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+}
+input[type="submit"]:hover{
+    background-color: rgb(1, 153, 153);
+}
+
+/*estilos de home.php se usara el mismo body para todos los demas apartados*/
+body{
+    border: 2px solid #d4d4d4;
+    padding: 10px;
+}
+.navegacion ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 10px;
+}
+.navegacion a{
+    text-decoration: none;
+    display: block;
+    color: rgb(63, 129, 252);
+    padding: 10px;
+}
+.navegacion li{
+    align-content: center;
+}
+.navegacion a:hover{
+    background-color: rgb(170, 170, 170);
+}
+table{
+    border: 2px solid #d4d4d4;
+    border-radius: 5px;
+    width: 100%;
+    border-bottom: none;
+}
+table tr td{
+    border-bottom: 2px solid #d4d4d4;
+    padding: 10px;
+}
